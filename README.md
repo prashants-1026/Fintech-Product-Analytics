@@ -101,7 +101,5 @@ This project demonstrates how data investigation, exploratory analysis and busin
 
 The analysis highlights the importance of data quality, customer journey tracking, investment behaviour and campaign efficiency in making informed product and business decisions.
 
-**Author:** Prashant S Warad 
-
 **Prepared by: Prashant Warad**  
 *Fintech Product Analytics | Independent Portfolio Project*
